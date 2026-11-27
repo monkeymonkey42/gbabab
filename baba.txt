@@ -1,7 +1,6 @@
 #profile-title: Впн от темы
-vless://52962d4f-37fc-444c-ae5a-4bd6bedd6d30@147.45.197.58:443?encryption=none&security=reality&sni=media.awlaevxe.ru&fp=firefox&pbk=5-o9SiZtcy9hnjPauts10Wgq9AUHA1TisZM5_9o3eSE&sid=cee005fd2b53abd4&type=tcp#🇩🇪 ЧЕРНЫЕ СПИСКИ 1
-vless://deac8277-0077-4c8a-a44d-bc4f2bda9cf6@65.38.121.147:18443?security=reality&encryption=none&authority=2&pbk=xo2rPAt34Xgmx7R0Ocqg-VFsnUTzhdEZrIgEPf4H1QQ&fp=chrome&spx=%2FL4cJkp7y4zJeURy&type=grpc&serviceName=1&sni=github.com&sid=0039930e35272c#🇷🇴 ЧЕРНЫЕ СПИСКИ 2
+vless://876913d3-b1e5-483c-b22d-71c0da11e4c1@87.242.95.78:8443?encryption=mlkem768x25519plus.native.0rtt.N0UiRped1BIUsGNr63-SJMWYXTy5OcPF8uFWbNGuoE4&security=reality&sni=lab.xnodes21.online&fp=firefox&pbk=ncD769lxcP-RDOUTOJeD7KYwuPbCULiEFk8cvcJRcFQ&sid=2723c9bcec7b4654&type=tcp&headerType=none&spx=%2F#%🇱🇹 ЧЕРНЫЕ СПИСКИ 1
+vless://deac8277-0077-4c8a-a44d-bc4f2bda9cf6@65.38.121.147:18443?security=reality&encryption=none&authority=2&pbk=xo2rPAt34Xgmx7R0Ocqg-VFsnUTzhdEZrIgEPf4H1QQ&fp=chrome&spx=%2FL4cJkp7y4zJeURy&type=grpc&serviceName=1&sni=github.com&sid=0039930e35272c#🇷🇴 ЧЕРНЫЕ СПИСКИ 2(NO AI)
 vless://a214ff44-f668-4f69-a7e1-4bb7e4bbc9b1@150.237.70.194:443/?encryption=none&fp=firefox&pbk=lGHUWQs9FlCWk-WnGeQUjXOzWgnZtNV2nZ1p7yY69E4&security=reality&sid=1e8844&sni=www.googletagmanager.com&spx=%2Fa6d129b1daadb87&type=tcp#🇳🇱 ЧЕРНЫЕ СПИСКИ 3(NO AI)
 vless://4ffc5e41-5a5c-486f-b31e-0b111d3eb3c4@5.129.199.42:443?encryption=none&security=tls&sni=watchtg.site&type=ws&host=watchtg.site&path=%2F481ed590502df9cab6efab9a3a080f92a7e92dd09aab1f1a#🇬🇧 ЧЕРНЫЕ СПИСКИ 4
-
-
+hy2://aa567c16-628d-40ed-88c2-60ad599a21d1@185.115.163.182:8444/?sni=player6.cdnguard.org&alpn=h3#🇳🇱 ЧЕРНЫЕ СПИСКИ 5
